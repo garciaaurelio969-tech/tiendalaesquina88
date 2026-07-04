@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abarrotes La Esquina - Tu Tienda de Confianza</title>
+    <style>
+        /* Estilos Globales */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Encabezado / Hero Section */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('tiendalaesquina2.jpeg') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 20px auto;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Sección de Galería / Fotos */
+        .gallery-section {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .gallery-section h2 {
+            margin-bottom: 30px;
+            color: #2c3e50;
+            position: relative;
+        }
+
+        .gallery-section h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #27ae60;
+            margin: 8px auto 0 auto;
+        }
+
+        .grid-fotos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .foto-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .foto-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .foto-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .foto-card p {
+            padding: 15px;
+            font-weight: bold;
+            background-color: white;
+        }
+
+        /* Sección de Información y Contacto */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .info-card h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Botón de WhatsApp */
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20ba5a;
+            transform: scale(1.03);
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsivo */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.2rem; }
+            header p { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado Principal -->
+    <header>
+        <h1>Abarrotes "La Esquina"</h1>
+        <p>Tu tienda de confianza con el mejor surtido y atención de la zona. ¡Siempre listos para atenderte!</p>
+        <a href="https://wa.me/525511402070" target="_blank" class="btn-whatsapp">Pedir por WhatsApp</a>
+    </header>
+
+    <div class="container">
+        
+        <!-- Sección de Fotos -->
+        <section class="gallery-section">
+            <h2>Nuestra Tienda</h2>
+            <div class="grid-fotos">
+                <div class="foto-card">
+                    <img src="tiendalaesquina2.jpeg" alt="Fachada de Abarrotes La Esquina">
+                    <p>¡Te esperamos en nuestra entrada principal!</p>
+                </div>
+                <div class="foto-card">
+                    <img src="tiendalaesquina.jpeg" alt="Interior de Abarrotes La Esquina">
+                    <p>Gran variedad de productos para tu hogar</p>
+                </div>
+            </div>
+        </section>
+
+        <hr style="border: 0; height: 1px; background: #ddd; margin: 40px 0;">
+
+        <!-- Sección de Información -->
+        <section class="info-grid">
+            <!-- Ubicación -->
+            <div class="info-card">
+                <h3>📍 Ubicación</h3>
+                <p>Estamos ubicados en una zona de excelente acceso dentro de la alcaldía:</p>
+                <p style="margin-top: 10px; font-weight: bold; color: #555;">
+                    Calle Francia,<br>
+                    Col. Álvaro Obregón,<br>
+                    Ciudad de México.
+                </p>
+            </div>
+
+            <!-- Contacto y Horarios -->
+            <div class="info-card">
+                <h3>📞 Contacto Directo</h3>
+                <p>¿Quieres consultar disponibilidad o hacer un pedido? Escríbenos directamente a nuestra línea de atención móvil.</p>
+                <p style="margin-top: 10px; font-weight: bold;">WhatsApp: 55 1140 2070</p>
+                <a href="https://wa.me/525511402070" target="_blank" class="btn-whatsapp">💬 Enviar Mensaje</a>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Pie de Página -->
+    <footer>
+        <p>&copy; 2026 Abarrotes La Esquina. Todos los derechos reservados. | Álvaro Obregón, CDMX</p>
+    </footer>
+
+</body>
+</html>
